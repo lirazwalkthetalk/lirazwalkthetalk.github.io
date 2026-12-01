@@ -28,7 +28,7 @@
       property="og:description"
       content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן."
     />
-    <meta property="og:image" content="./og.png" />
+    <meta property="og:image" content="./og.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה" />
@@ -41,8 +41,9 @@
       name="twitter:description"
       content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן."
     />
-    <meta name="twitter:image" content="./og.png" />
+    <meta name="twitter:image" content="./og.jpg" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="./assets/liraz-hero.webp" type="image/webp" />
     <link rel="manifest" href="./site.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -91,6 +92,9 @@ html[data-hero="d"] .hero-stance{display:none}
 .offer h3{margin:0 0 .6rem}
 .offer .offer-body{max-width:40rem;font-size:1.12rem;line-height:1.65}
 .offer .todo{display:block;margin-top:.9rem}
+.hero-photo{margin:0}
+.hero-photo img{display:block;width:100%;height:auto;border-radius:8px;border:1px solid rgba(197,155,95,.42);box-shadow:var(--shadow);background:var(--navy);object-fit:cover}
+@media (max-width:639px){.hero-photo{margin-top:.35rem}}
 </style>
     <script type="module" crossorigin src="./assets/index-want2.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Bw-0YLB1.css">
@@ -170,17 +174,18 @@ html[data-hero="d"] .hero-stance{display:none}
             <a class="btn btn-gold" href="#cta">בואו נדמיין יחד איך זה נראה אצלכם</a>
             <p class="micro">לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה | ליווי אישי מקצה לקצה.</p>
           </div>
-          <figure class="shot">
-            <div class="shot-frame shot-portrait" aria-hidden="true">
-              <div class="shot-mark">
-                <span class="shot-initials">ל״ב</span>
-                <span class="shot-kicker">צילום אמיתי</span>
-              </div>
-            </div>
-            <figcaption>
-              <span class="todo">[להשלים: צילום אמיתי]</span>
-              <span class="shot-note">פורטרט מבט ישיר, לבוש <bdi dir="ltr">Smart-Casual</bdi>, במרפאה אמיתית.</span>
-            </figcaption>
+          <figure class="hero-photo">
+            <picture>
+              <source type="image/webp" srcset="./assets/liraz-hero.webp" />
+              <img
+                src="./assets/liraz-hero.jpg"
+                width="750"
+                height="1000"
+                alt="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה"
+                decoding="async"
+                fetchpriority="high"
+              />
+            </picture>
           </figure>
         </div>
       </header>
