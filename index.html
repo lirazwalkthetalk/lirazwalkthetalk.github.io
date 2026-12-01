@@ -9,7 +9,7 @@
     <title>לירז בלומנפלד | המסדרת של מרפאות מומחים וקליניקות אסתטיקה</title>
     <meta
       name="description"
-      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. מרפאה שרצה גם בלעדיכם: יומן מלא, פניות שנענות ויציאה הביתה בזמן. לשיחה קצרה."
+      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן."
     />
     <meta
       name="keywords"
@@ -26,7 +26,7 @@
     />
     <meta
       property="og:description"
-      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. מרפאה שרצה גם בלעדיכם: יומן מלא, פניות שנענות ויציאה הביתה בזמן. לשיחה קצרה."
+      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן."
     />
     <meta property="og:image" content="./og.png" />
     <meta property="og:image:width" content="1200" />
@@ -39,7 +39,7 @@
     />
     <meta
       name="twitter:description"
-      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. מרפאה שרצה גם בלעדיכם: יומן מלא, פניות שנענות ויציאה הביתה בזמן. לשיחה קצרה."
+      content="לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן."
     />
     <meta name="twitter:image" content="./og.png" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
@@ -57,7 +57,7 @@
         "name": "לירז בלומנפלד",
         "alternateName": "Liraz Blumenfeld",
         "slogan": "המסדרת של מרפאות מומחים וקליניקות אסתטיקה",
-        "description": "לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. מרפאה שרצה גם בלעדיכם: יומן מלא, פניות שנענות ויציאה הביתה בזמן. לשיחה קצרה.",
+        "description": "לירז בלומנפלד, המסדרת של מרפאות מומחים וקליניקות אסתטיקה. אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות. יומן מלא, פניות שנענות ויציאה הביתה בזמן.",
         "areaServed": "IL",
         "availableLanguage": "he",
         "url": "/"
@@ -72,8 +72,27 @@
 .morning-close{padding-inline-start:1rem;border-inline-start:3px solid var(--gold);font-family:var(--font-display);font-size:1.25rem;font-weight:700;line-height:1.5;color:var(--navy)}
 .step p .how{display:block;margin-top:.55rem;color:var(--muted);font-family:var(--font-body);font-size:.98rem;font-weight:400;line-height:1.55}
 @media (min-width:720px){.morning li{grid-template-columns:9rem 1fr;gap:1.5rem;align-items:baseline}}
+.hero-stance{margin:-.15rem 0 1.15rem;max-width:36rem;color:var(--sage);font-family:var(--font-display);font-size:clamp(1.12rem,2.2vw,1.4rem);font-weight:700;line-height:1.4}
+html[data-hero="d"] .hero-stance{display:none}
+.research-lead{max-width:44rem;margin:-.4rem 0 1.75rem;font-size:1.12rem;line-height:1.7}
+.stats{list-style:none;margin:0 0 1.25rem;padding:0;display:grid;gap:.85rem}
+@media (min-width:720px){.stats{grid-template-columns:1fr 1fr}}
+.stat{padding:1.25rem 1.15rem 1.35rem;background:var(--cream);border-top:2px solid var(--gold)}
+.stat-num{margin:0 0 .55rem;color:var(--navy);font-family:var(--font-display);font-weight:800;font-size:clamp(1.65rem,3.2vw,2.1rem);line-height:1.15}
+.stat p{color:var(--ink)}
+.research-extra{max-width:44rem;margin:0 0 2rem;font-size:1.08rem;line-height:1.65}
+.research-sub{margin:0 0 1rem;font-size:clamp(1.25rem,2.4vw,1.55rem)}
+.decided{list-style:none;margin:0 0 1.5rem;padding:0;display:grid;gap:.7rem;counter-reset:dec}
+.decided li{position:relative;padding-inline-start:2.5rem;font-size:1.08rem;line-height:1.55;counter-increment:dec}
+.decided li:before{content:counter(dec, decimal-leading-zero);position:absolute;inset-inline-start:0;color:var(--sage);font-family:var(--font-display);font-weight:800;font-size:.95rem;letter-spacing:.08em}
+.research-note{max-width:44rem;padding:1rem 1.15rem;background:var(--cream);border-inline-start:3px solid var(--gold);font-size:1.08rem;line-height:1.65}
+.offer{margin-top:2rem;padding:1.5rem 1.25rem 1.6rem;background:var(--cream);border:1px solid var(--line);border-inline-start:3px solid var(--gold)}
+.offer-kicker{margin:0 0 .4rem;color:var(--sage);font-family:var(--font-display);font-weight:800;font-size:.9rem;letter-spacing:.06em}
+.offer h3{margin:0 0 .6rem}
+.offer .offer-body{max-width:40rem;font-size:1.12rem;line-height:1.65}
+.offer .todo{display:block;margin-top:.9rem}
 </style>
-    <script type="module" crossorigin src="./assets/index-want1.js"></script>
+    <script type="module" crossorigin src="./assets/index-want2.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Bw-0YLB1.css">
   </head>
   <body>
@@ -136,13 +155,15 @@
   var raw = new URLSearchParams(location.search).get("v");
   if (!raw) return;
   var key = raw.trim().toLowerCase();
-  var map = {"b":"מרפאה שרצה גם בלעדיכם: הצוות יודע מה לעשות, הפניות נענות, ואתם יוצאים לחופשה בלב שקט.","c":"לפתוח את הוואטסאפ בבוקר ולגלות שהפניות של הלילה כבר נענו ותורים כבר נקבעו."};
+  var map = {"b":"מרפאה שרצה גם בלעדיכם: הצוות יודע מה לעשות, הפניות נענות, ואתם יוצאים לחופשה בלב שקט.","c":"לפתוח את הוואטסאפ בבוקר ולגלות שהפניות של הלילה כבר נענו ותורים כבר נקבעו.","d":"אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות."};
   var next = map[key];
   if (!next) return;
   var el = document.getElementById("hero-title");
   if (el) el.textContent = next;
+  document.documentElement.dataset.hero = key;
 })();
 </script>
+            <p class="hero-stance">אני מחזירה את הרופא להיות רופא מומחה, ואת התפעול לצוות.</p>
             <p class="lede">
               אני לירז. אני נכנסת אליכם למרפאה ובונה מאחורי הקלעים את מה שמאפשר את היום הזה: צוות שיודע מה לעשות, פניות שנענות מהר, ומספרים שאתם מכירים. נהלים, אוטומציות ותסריטי קבלה הם רק הדרך. היעד הוא מרפאה שעובדת גם כשאתם לא שם.
             </p>
@@ -193,6 +214,44 @@
         </div>
       </section>
 
+
+      <section class="section band-stone" id="research" aria-labelledby="research-title">
+        <div class="wrap">
+          <h2 id="research-title">מה גיליתי כשבדקתי חודש שלם ביומן של מרפאה אסתטית</h2>
+          <p class="research-lead">במרפאה אסתטית שבדקתי, השוויתי חודש שלם ביומן למה שקרה בפועל, מהשעה שנקבעה ועד התשלום בקופה. אלה הממצאים, ואחר כך התוכנית שהחלטנו עליה יחד. בלי תוצאות עדיין.</p>
+          <ul class="stats">
+            <li class="stat">
+              <p class="stat-num">84 דקות במקום 20</p>
+              <p>ייעוץ אסתטי שתוכנן ל-20 דקות נמשך בפועל 84 דקות בממוצע אצל הרופא. גם בבוטוקס: 15 דקות ביומן, כ-57 דקות בפועל.</p>
+            </li>
+            <li class="stat">
+              <p class="stat-num">62%</p>
+              <p>מהביקורים הסתיימו באיחור של יותר מ-30 דקות.</p>
+            </li>
+            <li class="stat">
+              <p class="stat-num">41%</p>
+              <p>מהיומן היו ביקורות ללא תשלום: 243 מתוך 593 פגישות.</p>
+            </li>
+            <li class="stat">
+              <p class="stat-num">72 דקות במקום 27</p>
+              <p>ביקור ממוצע, מהשעה שנקבעה ועד התשלום בקופה, נמשך 72 דקות. ביומן הוא נראה כמו 27 דקות.</p>
+            </li>
+          </ul>
+          <p class="research-extra">ועוד ממצא מאותו יומן: 62% מהמשבצות חופפות לפגישה אחרת.</p>
+          <h3 class="research-sub">מה החלטנו יחד</h3>
+          <ol class="decided">
+            <li>אין יותר פגישות מקבילות.</li>
+            <li>מנהלת המרפאה מקבלת תפקיד של יועצת, וכל מטופל או מטופלת חדשים עוברים אצלה ייעוץ קצר לפני הכניסה לרופא.</li>
+            <li>משכי הפגישות ביומן יותאמו למציאות.</li>
+            <li>תיכנס הפסקת צהריים לרופא.</li>
+            <li>הצוות יעבוד בנוהל של מודעות לעיכובים, ויעדכן מטופלים.</li>
+            <li>יתווסף טלפון נוסף לצוות.</li>
+            <li>יוכנו סרטוני הסבר, ויוקם סוכן וואטסאפ למענה ללידים.</li>
+          </ol>
+          <p class="research-note">היעד למדידה בעוד חודש הוא ירידה מ-62% בשיעור הביקורים שמסתיימים באיחור של יותר מ-30 דקות. זו אבחנה ותוכנית. עדיין אין נתונים אחרי השינוי, ולכן אני לא מציגה כאן תוצאות.</p>
+        </div>
+      </section>
+
       <section class="section band-navy" id="pain" aria-labelledby="pain-title">
         <div class="wrap">
           <h2 id="pain-title">ובינתיים, אולי זה מה שקורה אצלכם היום:</h2>
@@ -234,7 +293,7 @@
           <h2 id="solution-title">אתם לא חולמים על עוד נוהל או עוד מערכת. אתם חולמים על מרפאה שרצה.</h2>
           <div class="split">
             <div class="prose">
-              <p class="lead-sentence">כשהמרפאה מסודרת, השאר קורה מעצמו: פניות נענות, תורים נקבעים והצוות עובד בלי שמישהו עומד מעליו.</p>
+              <p class="lead-sentence">כשהמרפאה מסודרת, הרופא חוזר לעשות רפואה, הצוות עובד בלי עומס מיותר, והמטופלים מחכים פחות.</p>
               <p>הבעיה ברוב הקליניקות היא לא השיווק, היא התפעול. אני מביאה ניסיון פיקודי מהשטח והתמחות במרפאות ואסתטיקה, מחברת בין אנשים, מספרים ותהליכים, ובונה תשתית שעובדת בשיטה ברורה, כדי שתוכלו לעשות את מה שאתם הכי טובים בו.</p>
             </div>
             <figure class="shot">
@@ -255,30 +314,36 @@
 
       <section class="section band-stone" id="services" aria-labelledby="services-title">
         <div class="wrap">
-          <h2 id="services-title">3 דברים שתרצו לראות במרפאה, ואיך אני מביאה אותם:</h2>
+          <h2 id="services-title">שלושה דברים שתרצו לראות במרפאה</h2>
           <ol class="steps">
             <li class="step">
               <div class="step-top">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-workflow" /></svg>
                 <span class="step-index">01</span>
               </div>
-              <p>קבלה שיודעת מה לעשות, בלי שתעמדו מעליה<span class="how">איך: כתיבת נהלים ותסריטי מכירה <bdi dir="ltr">(SOP)</bdi> לעמדת הקבלה.</span></p>
-            </li>
-            <li class="step">
-              <div class="step-top">
-                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-settings" /></svg>
-                <span class="step-index">02</span>
-              </div>
-              <p>פניות שנענות ונסגרות גם כשהקבלה לא זמינה<span class="how">איך: אוטומציות חכמות ו-<bdi dir="ltr">CRM (EasyBusy, ManyChat)</bdi> כדי שאף פנייה לא תישכח.</span></p>
+              <p>רופא שעושה רפואה<span class="how">אני מעבירה את התפעול מהרופא לצוות: ייעוץ ראשוני אצל מנהלת המרפאה, משכי פגישות שתואמים את המציאות, ובלי שיבוץ מקביל.</span></p>
             </li>
             <li class="step">
               <div class="step-top">
                 <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-users" /></svg>
+                <span class="step-index">02</span>
+              </div>
+              <p>צוות שעובד רגוע ונשאר<span class="how">זה היעד שאני מכוונת אליו, לא תוצאה שנמדדה. איך: נהלים, תסריטי מכירה <bdi dir="ltr">(SOP)</bdi> והכשרת צוות, כדי שהיום יתנהל בלי כיבוי שריפות.</span></p>
+            </li>
+            <li class="step">
+              <div class="step-top">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-clock" /></svg>
                 <span class="step-index">03</span>
               </div>
-              <p>צוות שעובד לבד, ומספרים שאתם מכירים<span class="how">איך: הכשרת צוות, תהליך קליטה ובקרת <bdi dir="ltr">KPI</bdi>.</span></p>
+              <p>מטופלים שמחכים פחות<span class="how">איך: יומן שמשקף את המציאות, נוהל עדכון מטופלים על עיכובים, ואוטומציות ו-<bdi dir="ltr">CRM (EasyBusy, ManyChat)</bdi> שעונים לפניות גם כשהקבלה לא זמינה.</span></p>
             </li>
           </ol>
+          <article class="offer" id="calendar-audit">
+            <p class="offer-kicker">שירות כניסה</p>
+            <h3>אבחון יומן</h3>
+            <p class="offer-body">אני בודקת חודש שלם ביומן שלכם מול מה שקרה בפועל, ומראה לכם איפה זמן הרופא דולף.</p>
+            <p class="todo">[להשלים: מחיר ומשך האבחון]</p>
+          </article>
         </div>
       </section>
 
